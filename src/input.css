@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+    --spacing-14: 3.5rem;
+    --spacing-125px: 125px;
+    --color-hoverspt: #18D760; 
+    --color-purplemain: #2D46B9; /*cor do spotify*/
+    --color-greenmain: #1ED760; /*cor do spotify*/
+    --font-size-9xl: 9rem;
+}
+
+@utility bg-size-175pct { /*desktop*/
+  background-size: 175%;
+}
+ 
+@utility bg-size-195pct {  /*mobile*/
+  background-size: 195%;
+}
+
+@utility bg-spotify-theme { /*desktop*/
+  background-image: url('/bursts.svg');
+}
+
+@utility bg-spotify-theme-mobile { /*mobile*/
+  background-image: url('/bursts-mobile.svg');
+}
+
+@utility bg-position-banner {
+  background-position: 46% 4%;
+}
+
+@utility bg-position-banner-mobile {
+  background-position: top 25% center;
+}

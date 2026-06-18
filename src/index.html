@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOCSCHOOL - Localizador de Escolas</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="img/image.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-900 box-border min-h-screen flex flex-col">
+
+    
+    <header class="bg-gray-300 border-b border-gray-200 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <h1 class="text-2xl font-bold text-blue-900">LOCSCHOOL</h1>
+                <span class="text-sm text-gray-600">Localizador de Escolas</span>
+            </div>
+            <div class="float-right hover:bg-gray-500">
+                <img src="./img/image.png" alt="Google Maps" class="w-12 h-12">
+            </div>
+            <div class="clear-both"></div>
+        </div>
+    </header>
+
+    
+    <div class="container mx-auto px-6 py-8 flex-grow mb-80">
+        
+        
+        <div class="flex flex-col lg:flex-row gap-8">
+            
+            
+            <aside class="w-full lg:w-64 order-2 lg:order-1">
+                <nav class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <button class="flex items-center gap-4 w-full px-6 py-4 hover:bg-blue-50 border-b border-gray-100 transition duration-200">
+                        <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white text-lg">👤</div>
+                        <span class="font-semibold text-gray-800">Minha Conta</span>
+                    </button>
+                    <button class="flex items-center gap-4 w-full px-6 py-4 hover:bg-blue-50 border-b border-gray-100 transition duration-200">
+                        <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white text-lg">🏠</div>
+                        <span class="font-semibold text-gray-800">Início</span>
+                    </button>
+                    <button class="flex items-center gap-4 w-full px-6 py-4 hover:bg-blue-50 border-b border-gray-100 transition duration-200">
+                        <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white text-lg">⚙️</div>
+                        <span class="font-semibold text-gray-800">Configurações</span>
+                    </button>
+                    <button class="flex items-center gap-4 w-full px-6 py-4 hover:bg-blue-50 transition duration-200">
+                        <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white text-lg">✉️</div>
+                        <span class="font-semibold text-gray-800">Mensagens</span>
+                    </button>
+                </nav>
+            </aside>
+
+            
+            <main class="flex-1 order-1 lg:order-2">
+                
+               
+                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
+                    <h2 class="text-xl font-bold text-gray-800 mb-6">Buscar Escolas</h2>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="flex-1 relative">
+                            <input type="text" placeholder="Digite o nome da escola ou localização..." class="w-full border-2 border-gray-300 rounded-lg px-5 py-3 focus:outline-none focus:border-blue-900 transition duration-200">
+                        </div>
+                        <button class="bg-blue-900 text-white font-semibold px-8 py-3 rounded-lg hover:bg-blue-800 transition duration-200 flex items-center justify-center gap-2">
+                            🔍 Pesquisar
+                        </button>
+                    </div>
+                </div>
+
+               
+                <div class="border-t-2 border-gray-200 mb-8"></div>
+
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="px-8 py-6 border-b border-gray-200 bg-gray-50">
+                        <h2 class="text-lg font-bold text-gray-800">Resultados da Busca</h2>
+                        <p class="text-sm text-gray-600 mt-1">4 escolas encontradas</p>
+                    </div>
+
+                    
+                    <div class="grid grid-cols-1 gap-0">
+                        
+                       
+                        <div class="flex justify-between items-center px-8 py-6 border-b border-gray-100 hover:bg-gray-50 transition duration-200">
+                            <div class="flex-1">
+                                <h3 class="font-bold text-gray-900 text-lg">Escola Estadual Profª Maria Silva</h3>
+                                <p class="text-sm text-gray-600 mt-1">Rua das Flores, 123 - Centro</p>
+                            </div>
+                            <div class="text-yellow-500 text-2xl ml-4">★★★★★</div>
+                        </div>
+
+                       
+                        <div class="flex justify-between items-center px-8 py-6 border-b border-gray-100 hover:bg-gray-50 transition duration-200">
+                            <div class="flex-1">
+                                <h3 class="font-bold text-gray-900 text-lg">Colégio Particular Profº João Souza</h3>
+                                <p class="text-sm text-gray-600 mt-1">Avenida Paulista, 456 - Bela Vista</p>
+                            </div>
+                            <div class="text-yellow-500 text-2xl ml-4">★★★★☆</div>
+                        </div>
+
+                        
+                        <div class="flex justify-between items-center px-8 py-6 border-b border-gray-100 hover:bg-gray-50 transition duration-200">
+                            <div class="flex-1">
+                                <h3 class="font-bold text-gray-900 text-lg">Instituto Santa Felicidade</h3>
+                                <p class="text-sm text-gray-600 mt-1">Rua da Paz, 789 - Vila Mariana</p>
+                            </div>
+                            <div class="text-yellow-500 text-2xl ml-4">★★★★★</div>
+                        </div>
+
+                        
+                        <div class="flex justify-between items-center px-8 py-6 hover:bg-gray-50 transition duration-200">
+                            <div class="flex-1">
+                                <h3 class="font-bold text-gray-900 text-lg">Colégio Novo Horizonte</h3>
+                                <p class="text-sm text-gray-600 mt-1">Rua das Acácias, 321 - Zona Sul</p>
+                            </div>
+                            <div class="text-yellow-500 text-2xl ml-4">★★★☆☆</div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+    
+    <footer class="fixed bottom-0 left-0 w-full bg-blue-900 text-white z-50 border-t border-blue-800">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <p class="font-bold text-lg">LOCSCHOOL</p>
+                    <p class="text-sm text-blue-200">Otimizando a Educação através da Geolocalização</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <ul class="flex gap-3">
+                        <li class="flex items-center justify-center text-xl bg-blue-800 w-12 h-12 rounded-full hover:bg-blue-200 transition duration-200">
+                            <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                        </li>
+                        <li class="flex items-center justify-center text-xl bg-blue-800 w-12 h-12 rounded-full hover:bg-blue-200 transition duration-200">
+                            <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                        </li>
+                        <li class="flex items-center justify-center text-xl bg-blue-800 w-12 h-12 rounded-full hover:bg-blue-200 transition duration-200">
+                            <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
